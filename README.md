@@ -12,6 +12,7 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/krishnedukuila/leetcode-solution/tree/master/0069-sqrtx) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Newton's Method
 |  |
 | ------- |
@@ -26,6 +27,7 @@
 | [0643-maximum-average-subarray-i](https://github.com/krishnedukuila/leetcode-solution/tree/master/0643-maximum-average-subarray-i) |
 | [0867-transpose-matrix](https://github.com/krishnedukuila/leetcode-solution/tree/master/0867-transpose-matrix) |
 | [1480-running-sum-of-1d-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/1480-running-sum-of-1d-array) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2574-left-and-right-sum-differences](https://github.com/krishnedukuila/leetcode-solution/tree/master/2574-left-and-right-sum-differences) |
 ## Hash Table
 |  |
@@ -81,4 +83,8 @@
 |  |
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/krishnedukuila/leetcode-solution/tree/master/0643-maximum-average-subarray-i) |
+## Sorting
+|  |
+| ------- |
+| [2089-find-target-indices-after-sorting-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/2089-find-target-indices-after-sorting-array) |
 <!---LeetCode Topics End-->
