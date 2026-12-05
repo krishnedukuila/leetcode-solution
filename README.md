@@ -26,6 +26,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/krishnedukuila/leetcode-solution/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0643-maximum-average-subarray-i](https://github.com/krishnedukuila/leetcode-solution/tree/master/0643-maximum-average-subarray-i) |
 | [0867-transpose-matrix](https://github.com/krishnedukuila/leetcode-solution/tree/master/0867-transpose-matrix) |
+| [0977-squares-of-a-sorted-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/0977-squares-of-a-sorted-array) |
 | [1480-running-sum-of-1d-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/1480-running-sum-of-1d-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2574-left-and-right-sum-differences](https://github.com/krishnedukuila/leetcode-solution/tree/master/2574-left-and-right-sum-differences) |
@@ -69,6 +70,7 @@
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/krishnedukuila/leetcode-solution/tree/master/0344-reverse-string) |
+| [0977-squares-of-a-sorted-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/0977-squares-of-a-sorted-array) |
 | [2000-reverse-prefix-of-word](https://github.com/krishnedukuila/leetcode-solution/tree/master/2000-reverse-prefix-of-word) |
 ## String
 |  |
@@ -86,5 +88,6 @@
 ## Sorting
 |  |
 | ------- |
+| [0977-squares-of-a-sorted-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/0977-squares-of-a-sorted-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/2089-find-target-indices-after-sorting-array) |
 <!---LeetCode Topics End-->
