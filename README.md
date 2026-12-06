@@ -21,6 +21,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/krishnedukuila/leetcode-solution/tree/master/0001-two-sum) |
+| [0042-trapping-rain-water](https://github.com/krishnedukuila/leetcode-solution/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/krishnedukuila/leetcode-solution/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/krishnedukuila/leetcode-solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/krishnedukuila/leetcode-solution/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -51,6 +52,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/krishnedukuila/leetcode-solution/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/krishnedukuila/leetcode-solution/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/krishnedukuila/leetcode-solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/krishnedukuila/leetcode-solution/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -69,6 +71,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/krishnedukuila/leetcode-solution/tree/master/0042-trapping-rain-water) |
 | [0344-reverse-string](https://github.com/krishnedukuila/leetcode-solution/tree/master/0344-reverse-string) |
 | [0977-squares-of-a-sorted-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/0977-squares-of-a-sorted-array) |
 | [2000-reverse-prefix-of-word](https://github.com/krishnedukuila/leetcode-solution/tree/master/2000-reverse-prefix-of-word) |
@@ -80,6 +83,7 @@
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/krishnedukuila/leetcode-solution/tree/master/0042-trapping-rain-water) |
 | [2000-reverse-prefix-of-word](https://github.com/krishnedukuila/leetcode-solution/tree/master/2000-reverse-prefix-of-word) |
 ## Sliding Window
 |  |
@@ -90,4 +94,8 @@
 | ------- |
 | [0977-squares-of-a-sorted-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/0977-squares-of-a-sorted-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/2089-find-target-indices-after-sorting-array) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/krishnedukuila/leetcode-solution/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
