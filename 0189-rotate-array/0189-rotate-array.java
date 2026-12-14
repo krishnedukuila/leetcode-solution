@@ -1,5 +1,4 @@
 class Solution {
-
     public void reverse(int[] nums , int i, int j ){
         while(i<= j){
             int temp = nums[i];
@@ -8,8 +7,6 @@ class Solution {
             i++;
             j--;
         }
-
-
     }
     public void rotate(int[] nums, int k){
         int n = nums.length;
@@ -17,7 +14,5 @@ class Solution {
         reverse(nums, 0, n-k-1);
         reverse(nums, n-k, n-1);
         reverse(nums, 0, n-1);
-
-        
     }
 }
