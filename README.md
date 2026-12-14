@@ -6,6 +6,7 @@
 | ------- |
 | [0009-palindrome-number](https://github.com/krishnedukuila/leetcode-solution/tree/master/0009-palindrome-number) |
 | [0069-sqrtx](https://github.com/krishnedukuila/leetcode-solution/tree/master/0069-sqrtx) |
+| [0189-rotate-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/0189-rotate-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/krishnedukuila/leetcode-solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [2235-add-two-integers](https://github.com/krishnedukuila/leetcode-solution/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/krishnedukuila/leetcode-solution/tree/master/2469-convert-the-temperature) |
@@ -26,6 +27,7 @@
 | [0053-maximum-subarray](https://github.com/krishnedukuila/leetcode-solution/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/krishnedukuila/leetcode-solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/krishnedukuila/leetcode-solution/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0189-rotate-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/0189-rotate-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/krishnedukuila/leetcode-solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/krishnedukuila/leetcode-solution/tree/master/0643-maximum-average-subarray-i) |
 | [0867-transpose-matrix](https://github.com/krishnedukuila/leetcode-solution/tree/master/0867-transpose-matrix) |
@@ -74,6 +76,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/krishnedukuila/leetcode-solution/tree/master/0042-trapping-rain-water) |
+| [0189-rotate-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/krishnedukuila/leetcode-solution/tree/master/0344-reverse-string) |
 | [0977-squares-of-a-sorted-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/0977-squares-of-a-sorted-array) |
 | [2000-reverse-prefix-of-word](https://github.com/krishnedukuila/leetcode-solution/tree/master/2000-reverse-prefix-of-word) |
