@@ -25,6 +25,7 @@
 | [0001-two-sum](https://github.com/krishnedukuila/leetcode-solution/tree/master/0001-two-sum) |
 | [0042-trapping-rain-water](https://github.com/krishnedukuila/leetcode-solution/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/krishnedukuila/leetcode-solution/tree/master/0053-maximum-subarray) |
+| [0088-merge-sorted-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/krishnedukuila/leetcode-solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/krishnedukuila/leetcode-solution/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0189-rotate-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/0189-rotate-array) |
@@ -76,6 +77,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/krishnedukuila/leetcode-solution/tree/master/0042-trapping-rain-water) |
+| [0088-merge-sorted-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/krishnedukuila/leetcode-solution/tree/master/0344-reverse-string) |
 | [0977-squares-of-a-sorted-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/0977-squares-of-a-sorted-array) |
@@ -97,6 +99,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/0088-merge-sorted-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/krishnedukuila/leetcode-solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [0977-squares-of-a-sorted-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/0977-squares-of-a-sorted-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/2089-find-target-indices-after-sorting-array) |
