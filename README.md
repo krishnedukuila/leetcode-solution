@@ -27,6 +27,7 @@
 | [0042-trapping-rain-water](https://github.com/krishnedukuila/leetcode-solution/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/krishnedukuila/leetcode-solution/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/krishnedukuila/leetcode-solution/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/krishnedukuila/leetcode-solution/tree/master/0054-spiral-matrix) |
 | [0088-merge-sorted-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/krishnedukuila/leetcode-solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/krishnedukuila/leetcode-solution/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -67,10 +68,12 @@
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/krishnedukuila/leetcode-solution/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/krishnedukuila/leetcode-solution/tree/master/0054-spiral-matrix) |
 | [0867-transpose-matrix](https://github.com/krishnedukuila/leetcode-solution/tree/master/0867-transpose-matrix) |
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/krishnedukuila/leetcode-solution/tree/master/0054-spiral-matrix) |
 | [0867-transpose-matrix](https://github.com/krishnedukuila/leetcode-solution/tree/master/0867-transpose-matrix) |
 ## Greedy
 |  |
