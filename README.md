@@ -8,6 +8,7 @@
 | [0048-rotate-image](https://github.com/krishnedukuila/leetcode-solution/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/krishnedukuila/leetcode-solution/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/krishnedukuila/leetcode-solution/tree/master/0319-bulb-switcher) |
 | [0628-maximum-product-of-three-numbers](https://github.com/krishnedukuila/leetcode-solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [2235-add-two-integers](https://github.com/krishnedukuila/leetcode-solution/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/krishnedukuila/leetcode-solution/tree/master/2469-convert-the-temperature) |
@@ -121,4 +122,8 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/krishnedukuila/leetcode-solution/tree/master/0042-trapping-rain-water) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/krishnedukuila/leetcode-solution/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
