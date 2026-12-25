@@ -9,6 +9,7 @@
 | [0069-sqrtx](https://github.com/krishnedukuila/leetcode-solution/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/0189-rotate-array) |
 | [0319-bulb-switcher](https://github.com/krishnedukuila/leetcode-solution/tree/master/0319-bulb-switcher) |
+| [0326-power-of-three](https://github.com/krishnedukuila/leetcode-solution/tree/master/0326-power-of-three) |
 | [0628-maximum-product-of-three-numbers](https://github.com/krishnedukuila/leetcode-solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [2235-add-two-integers](https://github.com/krishnedukuila/leetcode-solution/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/krishnedukuila/leetcode-solution/tree/master/2469-convert-the-temperature) |
@@ -126,4 +127,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/krishnedukuila/leetcode-solution/tree/master/0319-bulb-switcher) |
+## Recursion
+|  |
+| ------- |
+| [0326-power-of-three](https://github.com/krishnedukuila/leetcode-solution/tree/master/0326-power-of-three) |
 <!---LeetCode Topics End-->
