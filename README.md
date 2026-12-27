@@ -13,6 +13,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/krishnedukuila/leetcode-solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [2235-add-two-integers](https://github.com/krishnedukuila/leetcode-solution/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/krishnedukuila/leetcode-solution/tree/master/2469-convert-the-temperature) |
+| [3894-traffic-signal-color](https://github.com/krishnedukuila/leetcode-solution/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -85,6 +86,7 @@
 | [0054-spiral-matrix](https://github.com/krishnedukuila/leetcode-solution/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/krishnedukuila/leetcode-solution/tree/master/0059-spiral-matrix-ii) |
 | [0867-transpose-matrix](https://github.com/krishnedukuila/leetcode-solution/tree/master/0867-transpose-matrix) |
+| [3894-traffic-signal-color](https://github.com/krishnedukuila/leetcode-solution/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -103,6 +105,7 @@
 | ------- |
 | [0344-reverse-string](https://github.com/krishnedukuila/leetcode-solution/tree/master/0344-reverse-string) |
 | [2000-reverse-prefix-of-word](https://github.com/krishnedukuila/leetcode-solution/tree/master/2000-reverse-prefix-of-word) |
+| [3894-traffic-signal-color](https://github.com/krishnedukuila/leetcode-solution/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
