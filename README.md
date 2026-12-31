@@ -19,6 +19,7 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/krishnedukuila/leetcode-solution/tree/master/0069-sqrtx) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/krishnedukuila/leetcode-solution/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Newton's Method
 |  |
@@ -43,6 +44,7 @@
 | [0643-maximum-average-subarray-i](https://github.com/krishnedukuila/leetcode-solution/tree/master/0643-maximum-average-subarray-i) |
 | [0867-transpose-matrix](https://github.com/krishnedukuila/leetcode-solution/tree/master/0867-transpose-matrix) |
 | [0977-squares-of-a-sorted-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/0977-squares-of-a-sorted-array) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/krishnedukuila/leetcode-solution/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1480-running-sum-of-1d-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/1480-running-sum-of-1d-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2574-left-and-right-sum-differences](https://github.com/krishnedukuila/leetcode-solution/tree/master/2574-left-and-right-sum-differences) |
@@ -51,6 +53,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/krishnedukuila/leetcode-solution/tree/master/0001-two-sum) |
 | [0073-set-matrix-zeroes](https://github.com/krishnedukuila/leetcode-solution/tree/master/0073-set-matrix-zeroes) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/krishnedukuila/leetcode-solution/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -100,6 +103,7 @@
 | [0189-rotate-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/krishnedukuila/leetcode-solution/tree/master/0344-reverse-string) |
 | [0977-squares-of-a-sorted-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/0977-squares-of-a-sorted-array) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/krishnedukuila/leetcode-solution/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2000-reverse-prefix-of-word](https://github.com/krishnedukuila/leetcode-solution/tree/master/2000-reverse-prefix-of-word) |
 ## String
 |  |
@@ -122,6 +126,7 @@
 | [0088-merge-sorted-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/0088-merge-sorted-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/krishnedukuila/leetcode-solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [0977-squares-of-a-sorted-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/0977-squares-of-a-sorted-array) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/krishnedukuila/leetcode-solution/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/krishnedukuila/leetcode-solution/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Monotonic Stack
 |  |
